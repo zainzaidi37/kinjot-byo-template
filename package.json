@@ -7,6 +7,11 @@
   "devDependencies": {
     "wrangler": "4.156.2"
   },
+  "pnpm": {
+    "overrides": {
+      "miniflare@5.20261102.0-beta>ws": "8.23.0"
+    }
+  },
   "scripts": {
     "setup": "node vendor/scripts/byo-updater/customer-cli.mjs setup",
     "link": "node vendor/scripts/byo-updater/customer-cli.mjs link",
